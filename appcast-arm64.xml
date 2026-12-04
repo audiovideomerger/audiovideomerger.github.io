@@ -3,6 +3,17 @@
     <channel>
         <title>Audio Video Merger</title>
         <item>
+            <title>2.0.7</title>
+            <pubDate>Fri, 04 Dec 2026 11:50:20 +0000</pubDate>
+            <link>https://audiovideomerger.koman.app</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/kapoko/audio-video-merger/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>2.0.7</sparkle:version>
+            <sparkle:shortVersionString>2.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/kapoko/audio-video-merger/releases/download/v2.0.7/AudioVideoMerger-darwin-arm64-2.0.7.dmg" length="31392612" type="application/octet-stream" sparkle:edSignature="R2gAiVmmaD8DQRhDDUp64FaUkLJzedfoLUyPfVZBrs4VTOL1COUiWNAWGVqVsdgadu1CyyuLApylWy4GUmq2BQ=="/>
+        </item>
+        <item>
             <title>2.0.7-beta.2</title>
             <pubDate>Thu, 03 Dec 2026 16:12:25 +0000</pubDate>
             <link>https://audiovideomerger.koman.app</link>
@@ -13,17 +24,6 @@
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/kapoko/audio-video-merger/releases/download/v2.0.7-beta.2/AudioVideoMerger-darwin-arm64-2.0.7-beta.2.dmg" length="31388482" type="application/octet-stream" sparkle:edSignature="DfZh4ceaQrSwfr/h4n+9RGyhKxJX2SuXJoz1H8lgdhdvk8sOWxpCOcSFLVJBfmIpGGNNFz/j+tmr7yT4Su20Cg=="/>
-        </item>
-        <item>
-            <title>2.0.6</title>
-            <pubDate>Tue, 09 Jun 2026 13:50:11 +0000</pubDate>
-            <link>https://audiovideomerger.koman.app</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/kapoko/audio-video-merger/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>2.0.6</sparkle:version>
-            <sparkle:shortVersionString>2.0.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/kapoko/audio-video-merger/releases/download/v2.0.6/AudioVideoMerger-darwin-arm64-2.0.6.dmg" length="25281529" type="application/octet-stream" sparkle:edSignature="0QMhQQ9MoXP0sPvhxy7QmZmmr+nadon6kq892fYd7s3U77CT6dXStnmwIj6rT/7og1PgmxfvjeYVc1xV10tOBw=="/>
         </item>
     </channel>
 </rss>
