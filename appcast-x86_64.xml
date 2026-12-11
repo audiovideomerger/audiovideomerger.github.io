@@ -3,14 +3,14 @@
     <channel>
         <title>Audio Video Merger</title>
         <item>
-            <title>2.0.7</title>
-            <pubDate>Fri, 04 Dec 2026 11:50:21 +0000</pubDate>
+            <title>2.0.8</title>
+            <pubDate>Fri, 11 Dec 2026 12:46:01 +0000</pubDate>
             <link>https://audiovideomerger.koman.app</link>
             <sparkle:fullReleaseNotesLink>https://github.com/kapoko/audio-video-merger/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>2.0.7</sparkle:version>
-            <sparkle:shortVersionString>2.0.7</sparkle:shortVersionString>
+            <sparkle:version>2.0.8</sparkle:version>
+            <sparkle:shortVersionString>2.0.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kapoko/audio-video-merger/releases/download/v2.0.7/AudioVideoMerger-darwin-x86_64-2.0.7.dmg" length="36898615" type="application/octet-stream" sparkle:edSignature="ex36ZL5Di0LdtgPxCoPuh3OO7QWT3HhOduPEGbl19qQPDThSJaNtWtOnxOmp9Pf7DjQ1nUTXTDBdCTvV4aBBAw=="/>
+            <enclosure url="https://github.com/kapoko/audio-video-merger/releases/download/v2.0.8/AudioVideoMerger-darwin-x86_64-2.0.8.dmg" length="36930277" type="application/octet-stream" sparkle:edSignature="n1lHqzm6g/CgcPxCAXtIwLPSBnGzkoZezKYUYZ82+yBfic3Khlkmvd1p9njt38y8gEEjdoENnPccLsGbyvLGDg=="/>
         </item>
         <item>
             <title>2.0.7-beta.2</title>
